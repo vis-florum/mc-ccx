@@ -1,0 +1,16 @@
+*INCLUDE, Input=../clt.inp
+**
+*Orientation, name=Ori-1, system=CYLINDRICAL
+       0.025,         0.03,           0.,        0.025,         0.03,           1.
+*Orientation, name=Ori-2, system=CYLINDRICAL
+       0.125,         0.03,           0.,        0.125,         0.03,           1.
+*Orientation, name=Ori-3, system=CYLINDRICAL
+       0.225,         0.03,           0.,        0.225,         0.03,           1.
+*Orientation, name=Ori-4, system=CYLINDRICAL
+       0.325,         0.03,           0.,        0.325,         0.03,           1.
+*Orientation, name=Ori-5, system=CYLINDRICAL
+       0.425,         0.03,           0.,        0.425,         0.03,           1.
+*Orientation, name=Ori-trans, system=RECTANGULAR
+          0.,           0.,           1.,           0.,           1.,           0.
+**
+*INCLUDE, Input=../common.inp

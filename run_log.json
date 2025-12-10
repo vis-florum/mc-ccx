@@ -1,0 +1,65 @@
+{
+  "RinX_0010": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0010.inp",
+    "ended": "2025-11-09T22:29:53",
+    "rc": 0,
+    "log": "logs/RinX_0010.log",
+    "duration_s": 0
+  },
+  "RinX_0025": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0025.inp",
+    "ended": "2025-11-09T22:29:47",
+    "rc": 0,
+    "log": "logs/RinX_0025.log",
+    "duration_s": 0
+  },
+  "RinX_0050": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0050.inp",
+    "ended": "2025-11-09T22:29:46",
+    "rc": 0,
+    "log": "logs/RinX_0050.log",
+    "duration_s": 0
+  },
+  "RinX_0075": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0075.inp",
+    "ended": "2025-11-09T22:29:46",
+    "rc": 0,
+    "log": "logs/RinX_0075.log",
+    "duration_s": 0
+  },
+  "RinX_0100": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0100.inp",
+    "ended": "2025-11-09T22:29:46",
+    "rc": 0,
+    "log": "logs/RinX_0100.log",
+    "duration_s": 0
+  },
+  "RinX_0250": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0250.inp",
+    "ended": "2025-11-09T22:29:46",
+    "rc": 0,
+    "log": "logs/RinX_0250.log",
+    "duration_s": 0
+  },
+  "RinX_0500": {
+    "status": "success",
+    "started": "2025-11-09T22:29:46",
+    "inp": "meshstudy/RinX_0500.inp",
+    "ended": "2025-11-09T22:29:46",
+    "rc": 0,
+    "log": "logs/RinX_0500.log",
+    "duration_s": 0
+  }
+}

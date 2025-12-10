@@ -1,0 +1,86 @@
+*Solid Section, elset=lam1, orientation=Ori-1, material=Spruce
+,
+*Solid Section, elset=lam2, orientation=Ori-2, material=Spruce
+,
+*Solid Section, elset=lam3, orientation=Ori-3, material=Spruce
+,
+*Solid Section, elset=lam4, orientation=Ori-4, material=Spruce
+,
+*Solid Section, elset=lam5, orientation=Ori-5, material=Spruce
+,
+*Solid Section, elset=trans, orientation=Ori-trans, material=Spruce
+,
+** 
+** MATERIALS
+** 
+*Material, name=Spruce
+*Conductivity, type=ORTHO
+1.,1.,2.
+*Density
+390.,
+*Elastic, type=ENGINEERING CONSTANTS
+ 7.1e+08,  4.3e+08, 1.07e+10,       0.,       0.,       0.,  2.3e+07,    5e+08
+  6.2e+08,
+*Expansion, type=ORTHO, ZERO=0.
+ 0.1, 0.217, 0.008, 0.
+ 0.1, 0.217, 0.008, 0.
+** ----------------------------------------------------------------
+**
+** HOMOGENEOUS BCs
+**
+*Initial Conditions, Type=Temperature
+ALLNODES, 0.
+**Name: plane_xy Type: Displacement/Rotation
+*Boundary
+back_xy, 3, 3
+** Name: sym_xz Type: Symmetry/Antisymmetry/Encastre
+** YSYMM:
+*Boundary
+sym_xz, 2, 2
+sym_xz, 4, 4
+sym_xz, 6, 6
+** Name: sym_yz Type: Symmetry/Antisymmetry/Encastre
+** XSYMM:
+*Boundary
+sym_yz, 1, 1
+sym_yz, 5, 5
+sym_yz, 6, 6
+** 
+** STEP: Step-1
+** 
+*Step, nlgeom=NO
+*Coupled Temperature-displacement, STEADY STATE
+1.,1., 1e-05, 1.
+** 
+** INHOMOGENEOUS BOUNDARY CONDITIONS
+**
+** Temperature
+*Boundary
+sideface_yz, 11, 11, -0.06
+*Boundary
+sym_xz, 11, 11, -0.00
+** *Boundary
+** sym_yz, 11, 11, -0.00
+*Boundary
+topface_xz, 11, 11, -0.06
+** 
+** OUTPUT REQUESTS
+** 
+*Restart, write
+** 
+** FIELD OUTPUT: F-Output-1
+** 
+*Node Output
+** *Node File
+U, NT,
+*NODE PRINT, NSET=p_top_left
+U
+*NODE PRINT, NSET=p_top_right
+U
+*NODE PRINT, NSET=p_right_interface
+U
+*Element Output, Global=YES
+** *El File
+S, 
+**
+*End Step
